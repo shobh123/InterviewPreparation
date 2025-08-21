@@ -1,0 +1,119 @@
+{
+  // META Interview Prep Context
+  // This file is a comprehensive guide for preparing for a Senior Tech Lead (Full Stack: Java Spring Boot + Angular) interview at Meta.
+  // Each section is explained below for clarity.
+  "meta_interview_prep": {
+    "role": {
+      // Role details: Title, company, experience required, and expectations from the candidate.
+      "title": "Senior Tech Lead - Full Stack (Java Spring Boot + Angular)",
+      "company": "Meta",
+      "experience_required": "7+ years (Service-based transitioning to Product-based)",
+      "expectations": [
+        "Drive technical direction and architecture", // Lead technical decisions and architecture
+        "Mentor team members",                      // Guide and support team members
+        "Hands-on coding with leadership responsibilities", // Code actively while leading
+        "Collaborate across product, design, and engineering" // Work with multiple teams
+      ]
+    },
+    "responsibilities": [
+      // Key responsibilities for the role
+      "Lead design reviews and evaluate trade-offs",
+      "Develop backend APIs with Java + Spring Boot",
+      "Build Angular-based front-end applications",
+      "Design for scalability, availability, and performance",
+      "Ensure code quality, testing, and security best practices"
+    ],
+    "technical_knowledge": {
+      // Technical knowledge required for the role
+      "core_java": [
+        "OOP principles (Encapsulation, Polymorphism, Abstraction, Inheritance)", // Object-oriented programming basics
+        "Concurrency: Threads, Executors, CompletableFuture", // Multithreading and async programming
+        "Memory Management and Garbage Collection", // Java memory handling
+        "Collections Framework, Data Structures, Algorithms" // Data handling and algorithms
+      ],
+      "spring_boot": [
+        "@SpringBootApplication, @RestController, @Service, @Repository, @Transactional", // Key Spring Boot annotations
+        "Dependency Injection (constructor vs field)", // DI best practices
+        "Spring Data JPA: Entities, Repositories, JPQL", // ORM and data access
+        "Spring Security: JWT, OAuth2, method-level security", // Security mechanisms
+        "Microservices: service discovery, config server, load balancing", // Microservice architecture
+        "Global exception handling with @ControllerAdvice" // Error handling
+      ],
+      "angular": [
+        "Modules, Components, Directives, Pipes, Services", // Angular building blocks
+        "Reactive vs Template-driven forms", // Form handling approaches
+        "RxJS Observables (map, switchMap, debounceTime)", // Async programming in Angular
+        "HTTPClient with Interceptors (JWT, error handling)", // API calls and security
+        "Performance: lazy loading, OnPush change detection" // Performance optimization
+      ],
+      "system_design": [
+        "Load balancing, CDN, caching (Redis, Memcached)", // Scalability and performance
+        "SQL vs NoSQL and trade-offs", // Database choices
+        "CAP theorem, availability vs consistency", // Distributed systems theory
+        "Event-driven architecture (Kafka, RabbitMQ)", // Asynchronous system design
+        "Monitoring and logging (ELK, Prometheus, Grafana)" // Observability tools
+      ],
+      "soft_skills": [
+        "Clear communication of trade-offs", // Explain pros/cons
+        "Mentorship and team guidance", // Support team growth
+        "Decision making under ambiguity", // Make decisions with limited info
+        "Product-oriented thinking" // Focus on product impact
+      ]
+    },
+    "preparation_strategy": [
+      // Recommended strategy for interview preparation
+      "Revise Core Java (collections, streams, concurrency)",
+      "Practice DSA on LeetCode (Meta tagged problems)",
+      "Deep dive into Spring Boot internals",
+      "Build an end-to-end microservice project",
+      "Polish Angular skills with CRUD + JWT project",
+      "Daily system design practice (2\u20133 problems)",
+      "Mock interviews with peers/mentors"
+    ],
+    "study_topics": {
+      // Specific topics to study for each area
+      "java": [
+        "String, StringBuilder, StringBuffer", // String handling
+        "volatile, synchronized, AtomicInteger", // Concurrency primitives
+        "Stream API (map, filter, reduce)" // Functional programming
+      ],
+      "spring_boot": [
+        "Difference between @Component, @Service, @Repository", // Spring stereotypes
+        "Spring Boot Actuator", // Monitoring endpoints
+        "@Async and async processing" // Async execution
+      ],
+      "angular": [
+        "Lifecycle hooks (ngOnInit, ngOnDestroy)", // Component lifecycle
+        "Structural vs Attribute directives", // Angular directives
+        "Angular vs React (enterprise trade-offs)" // Framework comparison
+      ],
+      "system_design": [
+        "Rate limiting (Token Bucket, Leaky Bucket)", // API protection
+        "Database sharding and replication", // Scaling databases
+        "Caching strategies (write-through, write-back)" // Cache management
+      ]
+    },
+    "mock_qna": [
+      // Example interview questions and answers
+      {
+        "question": "How does @Transactional work internally?",
+        "answer": "Uses AOP proxies to wrap method calls. Starts transaction before execution, commits on success, rolls back on RuntimeException. Example: bank transfer service."
+      },
+      {
+        "question": "How would you design a global chat system?",
+        "answer": "WebSockets for real-time messaging, Kafka for async queueing, sharded DB for chat history, Redis for online presence tracking."
+      },
+      {
+        "question": "How does Angular handle async calls?",
+        "answer": "Through RxJS Observables. Subscriptions update UI. Example: autocomplete search with debounceTime."
+      }
+    ],
+    "mentor_advice": [
+      // Advice from mentors for interview success
+      "Think at scale \u2014 always assume millions of users",
+      "Explain trade-offs instead of giving single answers",
+      "Show product thinking, not just coding skills",
+      "Be transparent about unknowns and reasoning process"
+    ]
+  }
+}
