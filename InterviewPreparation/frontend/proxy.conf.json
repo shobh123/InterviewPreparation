@@ -1,0 +1,6 @@
+{
+	"/hello": { "target": "http://localhost:8080", "secure": false },
+	"/api": { "target": "http://localhost:8080", "secure": false },
+	"/oops": { "target": "http://localhost:8080", "secure": false },
+	"/thread": { "target": "http://localhost:8080", "secure": false }
+}
